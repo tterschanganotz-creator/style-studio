@@ -1,1 +1,2 @@
-Update 3.1: Nur index.html, sw.js, manifest.webmanifest und beide PNG-Dateien in das bestehende Repository hochladen. Keine privaten Daten. Speichername unverändert. Vorher Backup behalten. Nach Veröffentlichung App erneut öffnen. Symbol kann auf iOS zwischengespeichert bleiben. Nicht die bestehende App löschen.
+Style Studio 3.2 – Personal Styling
+Vor dem Update JSON-Sicherung exportieren. Alle sechs Dateien im bestehenden GitHub-Repository im Hauptverzeichnis hochladen. Keine privaten Fotos oder JSON-Dateien hochladen. Profil unter Mein Stil speichern. Profil im Generator verwenden übernimmt Stil, Anlass und Farbpalette; übrige Angaben sind zunächst nur gespeichert.
