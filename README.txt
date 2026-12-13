@@ -1,1 +1,1 @@
-Version 3.3 – bestehende sechs Dateien ersetzen. Vorher JSON sichern. Generator: bis zu drei lokale regelbasierte Vorschläge; fehlende Kategorien werden angezeigt. Auswahl manuell änderbar. Keine KI/API.
+Version 3.4 Smart Storage. Nur diese sechs Programmdateien auf GitHub hochladen. Niemals private JSON-Sicherungen. Alte Datenbank bleibt erhalten. Nach Update Anzahl prüfen; falls nötig private Sicherung in der App importieren. Vor weiteren Einträgen App neu öffnen und Speicherung prüfen.
