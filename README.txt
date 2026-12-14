@@ -1,1 +1,2 @@
-Version 3.4 Smart Storage. Nur diese sechs Programmdateien auf GitHub hochladen. Niemals private JSON-Sicherungen. Alte Datenbank bleibt erhalten. Nach Update Anzahl prüfen; falls nötig private Sicherung in der App importieren. Vor weiteren Einträgen App neu öffnen und Speicherung prüfen.
+Style Studio 4.0 – Personal Stylist
+Vor Update JSON-Sicherung exportieren. Nur diese sechs Dateien im bestehenden GitHub-Repository ersetzen. App schließen und neu öffnen. Bestand prüfen. Stylingdaten separat in Generator importieren, niemals auf GitHub hochladen. Bei fehlendem Bestand nicht weiterarbeiten; Sicherung behalten.
