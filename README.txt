@@ -1,28 +1,28 @@
-Style Studio 4.4 – Smart Personal Stylist
-Update auf Basis der getesteten Version 4.3.4.
+My Personal Style Studio 4.4.1 – Styling & Planner Refinement
+Update für GitHub Pages auf Basis von Version 4.4.
 
-INSTALLATION AUF IPHONE / IPAD
-1. Bisherige App > Einstellungen > Export JSON. Private Sicherung in Dateien aufbewahren. Nicht auf GitHub hochladen.
+SICHER INSTALLIEREN (iPhone / iPad)
+1. In der bisherigen App Einstellungen > Export JSON. Private Sicherung in Dateien aufbewahren. Nicht auf GitHub hochladen.
 2. ZIP in der Dateien-App antippen und entpacken.
-3. Im bestehenden GitHub-Repository denselben Branch und dieselbe Verzeichnisebene verwenden: Add file > Upload files. Alle 6 Dateien aus dem Ordner ersetzen: index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png, README.txt.
-4. Commit changes bestätigen und warten, bis GitHub Pages die neue Version veröffentlicht.
-5. Bisherige Webadresse in Safari aktualisieren, Home-Bildschirm-App schließen und erneut öffnen. Die Überschrift muss 4.4 anzeigen. Keine Browserdaten löschen.
-6. Kleidungsstücke, Fotos, Stilprofil, Galerie und Planer kontrollieren. Die bestehende Datenbank wird unverändert weiterverwendet. Nur wenn Daten fehlen, die private JSON-Sicherung über Einstellungen > Import JSON importieren (ersetzt den aktuellen Bestand).
+3. Im bestehenden GitHub-Repository denselben Branch und dieselbe Verzeichnisebene verwenden: Add file > Upload files. Alle 6 Dateien ersetzen: index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png, README.txt.
+4. Commit changes bestätigen und warten, bis Pages die Dateien veröffentlicht.
+5. Bisherige Webadresse in Safari aktualisieren, Home-Bildschirm-App schließen und erneut öffnen. Die Überschrift muss 4.4.1 anzeigen. Keine Browserdaten löschen.
+6. Kleidungsstücke, Originalfotos, Stilprofil, Galerie, vorhandene Wochenplanung und Bewertungen kontrollieren. Die bestehende IndexedDB wird weiterverwendet. Nur wenn Daten fehlen, die private JSON-Sicherung importieren (Import ersetzt den aktuellen Bestand).
 
-NEU IN 4.4
-• Generator: Abwechslung (Ausgewogen / Mehr Abwechslung / Bewährte Kombinationen), stärkere Variation von Ausschnitten, farbliche Abstimmung, Fit- und Materialpräferenzen aus dem vorhandenen Profil. Die Schalter gelten für den jeweiligen Generierungslauf. Temperatur und Schuhregeln bleiben aktiv.
-• „Gefällt mir“ und „Nicht mein Stil“ speichern zusätzlich zu bisherigen Stückbewertungen lokale Stilmerkmale und Kombinationen. Lernschalter deaktiviert deren Einfluss, ohne Daten zu löschen. Bereits vorhandene Stückbewertungen werden weiter genutzt. Keine selbst trainierende Foto-KI.
-• „Steirisch“ bevorzugt ausdrücklich so bezeichnete Teile, soweit sie zur Temperatur und zum Anlass passen. Ist kein solches Stück verfügbar, wird ein angelehnter Look statt erfundener Trachtenkleidung angezeigt. Tauschen bewahrt nach Möglichkeit den ausdrücklich regionalen Bezug.
-• Accessoires: Schuh-/Taschen-/Gürtelabstimmung, winterliche Hauben und Handschuhe aus dem vorhandenen Bestand bis 5 °C; Schmuck nur nach Auswahl. Fehlende Taschen oder Schmuckstücke werden nicht erfunden.
-• Analyse: Bestand, gespeicherte Kombinationen, nicht in Outfits verwendete Stücke, protokollierte Tragetage, Bewertungen. „Nicht erfasst“ bedeutet nicht „ungetragen“. Abwechslung direkt starten.
-• Galerie: Suche nach Outfitname, ID oder Kleidungsstück; Filter für Stil, Anlass, Temperatur und Anprobe zusätzlich zu Favoriten. Bei älteren Outfits wird die Temperatur aus den Notizen gelesen oder als unbekannt behandelt.
-• Planer: Startdatum und je sieben Tage Stil, Anlass, Außentemperatur einstellen, Vorschau generieren und freie Tage übernehmen. Vorhandene Tage bleiben unverändert. Ohne geeignete Basis, Schuhe oder Kälteschutz gibt es einen Hinweis statt eines unvollständigen Tagesplans. Geplante Outfits können optional in die Galerie übernommen werden. Packliste bleibt erhalten.
-• Die komplette Galerie der 4.3.4 bleibt erhalten: Originale, Anprobe, Vergleich, mehrere Fotos, Vergrößern, gezielt ersetzen/löschen, Lade- und Speicherbestätigung, Collage, Bildanweisung, Favoriten, Heute getragen.
-• Keine kostenpflichtige API und keine externen Stylingdienste. Wetter wird manuell eingegeben; KI-Modefotos entstehen weiterhin separat in ChatGPT und werden manuell importiert. Keine Garantie für reale Passform, Materialstärke oder pauschale Wärmeeignung.
+NEU IN 4.4.1
+• Bewertungen sind umkehrbar und können in Generator, Galerie und Analyse abgegeben bzw. geändert werden. Gründe: Gesamtlook, einzelne Stücke, Farbe, Schnitt, Ausschnitt; optionale Notiz. Bei einem spezifischen Grund die betreffenden Teile auswählen. Die Zuordnung von Merkmalen beruht auf den verfügbaren Textdaten. Eine negative Kombination sperrt nicht automatisch ihre Einzelteile. Alte Bewertungen bleiben als bisherige zusammengefasste Lernwerte erhalten; frühere Einzelgründe lassen sich nicht rekonstruieren. Der Lernschalter wirkt weiterhin.
+• Temperaturregeln: kurze Röcke bei höchstens 5 °C nicht automatisch auswählen, geeignete Schuhe und wärmere Lagen bevorzugen. Hauben/Handschuhe bei Kälte, bei festlichen oder beruflichen Anlässen keine ausdrücklich sportlichen bzw. Arbeitshauben. Materialstärke, Wärme und Komfort sind beim Tragen zu prüfen. Steirische Akzente können statt Bluse auch über eine tatsächlich vorhandene regionale Weste entstehen; bei fehlenden passenden Teilen nur angelehnter Look.
+• Generator und Galerie zeigen Basislook und äußere Schichten separat. Schuhe bleiben im Basislook, Schal/Tuch wird als Übergangs-/Außenteil gruppiert. Empfehlungen sind kürzer; vorhandene Stylingdaten werden genutzt, keine neue Foto-KI.
+• Analyse: Kategorie-Balken, Originalfotos, Sortierung/Auswahl nach gespeicherten Outfits, protokollierten Tragetagen oder nicht gespeicherten Teilen; „mehrfach kombiniert“ erst ab zwei Outfits. Entdecken aus verschiedenen Kategorien.
+• Planer: deutsche Wochentage, visuelle Tageskarten, Vorschau je Tag bearbeiten, Temperatur/Stil/Anlass anpassen, einzelne Teile tauschen und fixieren, Tag neu kombinieren, geeignete Galerie-Favoriten übernehmen. Vorhandene Tage werden beim automatischen Wochenvorschlag nicht überschrieben; Bearbeitung ist ausdrücklich möglich. Wiederholungen: ausgewogen, möglichst abwechslungsreich oder kompakt reisen. Wiederverwendung ist eine Präferenz, keine Garantie; verfügbare und geeignete Teile begrenzen die Auswahl.
+• Packliste: nach Kategorie gruppiert, eindeutige ID, Name, Farbe, Foto, Anzahl geplanter Tage, optionaler Zeitraum, Fortschrittsanzeige und gespeicherte Häkchen pro Zeitraum. Ein Kleidungsstück wird pro Zeitraum nur einmal gezählt. Häkchen können für den jeweiligen Zeitraum zurückgesetzt werden.
+• Galerie: übersichtliche Filter, Innen-/Außenansicht der Originalteile, Navigation zwischen den gefilterten Outfits. Bestehende Originale, Anprobe, Vergleich, mehrere Fotos, Vergrößern, Ersetzen/Löschen, Collage, Bildanweisung, Favoriten und Heute getragen bleiben erhalten.
+• Keine API, keine zusätzlichen Kosten, keine externen Stylingdienste. Wetterwünsche manuell. KI-Anproben weiterhin separat in ChatGPT erstellen und importieren; keine exakte Passformprüfung. Offline-Code in Service Worker v441; erste erfolgreiche Online-Aktualisierung erforderlich.
 
-PRAXISTEST NACH DEM UPDATE
-1. 301 (oder aktuellen Stand) Kleidungsstücke und bestehende Fotos/Galerie prüfen.
-2. Generator: Chocolate Luxury / Alltag / 10 °C; Sporty Chic / Freizeit / 20 °C; Feminine Chic / Alltag / 25 °C; Steirisch / Festlich / 10 °C. Abwechslung und Tauschen testen.
-3. Bewertung abgeben; Analyse öffnen. Galerie mit Stil, Temperatur und Anprobe filtern.
-4. Planer: 7 Tage einstellen, Vorschau erstellen, einen bereits geplanten Tag freilassen bzw. unverändert lassen. Freie Tage übernehmen, Packliste prüfen. Ein geplantes Outfit in Galerie speichern.
-5. App neu starten, gespeicherte Daten prüfen; nach erfolgreichem Test eine private Sicherung exportieren.
+PRAXISTEST NACH DER INSTALLATION
+1. Datenbestand (zuletzt 301 Teile), Galerie, alte Bewertungen und die vorhandenen sieben Plantage kontrollieren.
+2. Chocolate Luxury / Alltag / 5 oder 10 °C: Vorschläge vergleichen, einen Look bewerten und anschließend die Bewertung korrigieren. Analyse prüfen.
+3. Steirisch / Festlich / 5 °C: regionalen Akzent und passende Winteraccessoires prüfen.
+4. Planer: freien oder bestehenden Tag bearbeiten, ein Teil fixieren, neu kombinieren, speichern. Vorhandene Tage beim Wochenvorschlag unverändert lassen. Packliste Zeitraum setzen und Häkchen setzen; neu starten und kontrollieren.
+5. Galerie: Filter, Originale, Anprobe, Vergleich und Navigation testen.
+6. Nach erfolgreicher Online-Aktualisierung Flugmodus einschalten (WLAN ebenfalls aus), erneut öffnen und Generator / Planer testen. Anschließend Sicherung exportieren.
